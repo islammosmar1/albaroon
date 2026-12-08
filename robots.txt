@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://islammosmar1.github.io/albaroon/sitemap.xml
